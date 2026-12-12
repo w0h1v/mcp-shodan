@@ -6,12 +6,12 @@
     "url": "https://github.com/w0h1v/mcp-shodan",
     "source": "github"
   },
-  "version": "1.0.42",
+  "version": "1.0.43",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "@burtthecoder/mcp-shodan",
-      "version": "1.0.42",
+      "version": "1.0.43",
       "transport": {
         "type": "stdio"
       },
